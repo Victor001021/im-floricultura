@@ -1,0 +1,500 @@
+{
+  "loja": {
+    "nome": "I.M Floricultura",
+    "whatsapp": "5511969891312",
+    "telefone_exibicao": "(11) 96989-1312",
+    "email": "inaliasantos743gr@gmail.com",
+    "endereco": "Rua das Hortênsias, 143 - Parque Santa Rosa, Suzano - SP, CEP 08664-020",
+    "horario_funcionamento": "Seg a sáb, 8h às 19h | Dom, 8h às 13h"
+  },
+  "flores_avulsas": [
+    {
+      "id": "flor-rosa",
+      "nome": "Rosa",
+      "significado": "Amor profundo, paixão intensa, romance, admiração e devoção sincera",
+      "preco": 12.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/rosa.png"
+    },
+    {
+      "id": "flor-hibisco",
+      "nome": "Hibisco",
+      "significado": "Beleza delicada, feminilidade, energia vibrante, charme tropical e virtude",
+      "preco": 10.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/hibisco.png"
+    },
+    {
+      "id": "flor-margarida",
+      "nome": "Margarida",
+      "significado": "Pureza, inocência, leveza, afeto verdadeiro e simplicidade alegre",
+      "preco": 6.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/margarida.png"
+    },
+    {
+      "id": "flor-cerejeira",
+      "nome": "Flor de cerejeira",
+      "significado": "Renovação, esperança, beleza efêmera da vida e novos ciclos",
+      "preco": 25.0,
+      "unidade": "galho",
+      "imagem": "/imagens/flores/cerejeira.png"
+    },
+    {
+      "id": "flor-orquidea",
+      "nome": "Orquídea",
+      "significado": "Sofisticação, luxo, requinte, beleza rara, força e admiração duradoura",
+      "preco": 89.0,
+      "unidade": "vaso",
+      "selos": ["MAIS VENDIDO"],
+      "imagem": "/imagens/flores/orquidea.png"
+    },
+    {
+      "id": "flor-aster",
+      "nome": "Áster",
+      "significado": "Paciência, sabedoria, delicadeza, encanto e elegância discreta",
+      "preco": 7.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/aster.png"
+    },
+    {
+      "id": "flor-tulipa",
+      "nome": "Tulipa",
+      "significado": "Declaração de amor verdadeiro, elegância, carinho e perfeição",
+      "preco": 15.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/tulipa.png"
+    },
+    {
+      "id": "flor-girassol",
+      "nome": "Girassol",
+      "significado": "Alegria contagiante, lealdade, vitalidade, otimismo e energia positiva",
+      "preco": 12.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/girassol.png"
+    },
+    {
+      "id": "flor-lavanda",
+      "nome": "Lavanda",
+      "significado": "Calma, serenidade, paz interior, acolhimento, equilíbrio e devoção",
+      "preco": 20.0,
+      "unidade": "maço",
+      "imagem": "/imagens/flores/lavanda.png"
+    },
+    {
+      "id": "flor-jasmim",
+      "nome": "Jasmim",
+      "significado": "Amabilidade, doçura, simpatia, pureza e encanto envolvente",
+      "preco": 9.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/jasmim.png"
+    },
+    {
+      "id": "flor-lirio",
+      "nome": "Lírio",
+      "significado": "Pureza, paz, nobreza de espírito, respeito e harmonia",
+      "preco": 18.0,
+      "unidade": "haste",
+      "selos": ["MAIS VENDIDO"],
+      "imagem": "/imagens/flores/lirio.png"
+    },
+    {
+      "id": "flor-cravo",
+      "nome": "Cravo",
+      "significado": "Admiração, respeito profundo, gratidão, distinção e amor fiel",
+      "preco": 7.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/cravo.png"
+    },
+    {
+      "id": "flor-hortensia",
+      "nome": "Hortênsia",
+      "significado": "Gratidão sincera, abundância, compreensão, harmonia e emoções genuínas",
+      "preco": 22.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/hortensia.png"
+    },
+    {
+      "id": "flor-peonia",
+      "nome": "Peônia",
+      "significado": "Prosperidade, romance pleno, boa sorte, honra e felicidade conjugal",
+      "preco": 28.0,
+      "selos": ["MAIS VENDIDO"],
+      "unidade": "haste",
+      "imagem": "/imagens/flores/peonia.png"
+    },
+    {
+      "id": "flor-iris",
+      "nome": "Íris",
+      "significado": "Esperança, fé, sabedoria, coragem e boas notícias",
+      "preco": 12.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/iris.png"
+    },
+    {
+      "id": "flor-gardenia",
+      "nome": "Gardênia",
+      "significado": "Carinho puro, sinceridade, gentileza, doçura e amor secreto",
+      "preco": 15.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/gardenia.png"
+    },
+    {
+      "id": "flor-lotus",
+      "nome": "Flor de lótus",
+      "significado": "Renascimento, superação, pureza espiritual, serenidade e iluminação",
+      "preco": 30.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/lotus.png"
+    },
+    {
+      "id": "flor-dalia",
+      "nome": "Dália",
+      "significado": "Elegância, dignidade, compromisso duradouro, força interior e criatividade",
+      "preco": 14.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/dalia.png"
+    },
+    {
+      "id": "flor-crisantemo",
+      "nome": "Crisântemo",
+      "significado": "Longevidade, lealdade, alegria serena, sinceridade e bem-estar",
+      "preco": 8.0,
+      "unidade": "haste",
+      "selos": ["PREMIUM"],
+      "imagem": "/imagens/flores/crisantemo.png"
+    },
+    {
+      "id": "flor-narciso",
+      "nome": "Narciso",
+      "significado": "Recomeço, renovação, vitalidade, esperança e novos horizontes",
+      "preco": 10.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/narciso.png"
+    },
+    {
+      "id": "flor-azaleia",
+      "nome": "Azaleia",
+      "significado": "Delicadeza, feminilidade, ternura, cuidado e perseverança",
+      "preco": 45.0,
+      "unidade": "vaso",
+      "imagem": "/imagens/flores/azaleia.png"
+    },
+    {
+      "id": "flor-geranio",
+      "nome": "Gerânio",
+      "significado": "Amizade verdadeira, alegria acolhedora, conforto e boas energias para o lar",
+      "preco": 25.0,
+      "unidade": "vaso",
+      "imagem": "/imagens/flores/geranio.png"
+    },
+    {
+      "id": "flor-gerbera",
+      "nome": "Gérbera",
+      "significado": "Alegria pura, entusiasmo, leveza, energia vibrante e celebração da vida",
+      "preco": 8.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/gerbera.png"
+    },
+    {
+      "id": "flor-anemona",
+      "nome": "Anêmona",
+      "significado": "Expectativa apaixonada, sinceridade, proteção e sensibilidade",
+      "preco": 16.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/anemona.png"
+    },
+    {
+      "id": "flor-alstroemeria",
+      "nome": "Alstroeméria",
+      "significado": "Amizade duradoura, cumplicidade, devoção, apoio mútuo e prosperidade",
+      "preco": 7.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/alstroemeria.png"
+    },
+    {
+      "id": "flor-papoula",
+      "nome": "Papoula",
+      "significado": "Lembrança afetuosa, imaginação, paz, consolo e beleza marcante",
+      "preco": 14.0,
+      "unidade": "haste",
+      "imagem": "/imagens/flores/papoula.png"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "buque-classico-12-rosas",
+      "nome": "Buquê Clássico 12 Rosas",
+      "categoria": "buques",
+      "descricao": "Arranjo atemporal composto por 12 rosas vermelhas frescas de haste longa, cuidadosamente selecionadas e envoltas em elegante papel importado azul-noite, finalizado com laço de fita de cetim off-white.",
+      "preco_a_partir_de": 189.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": ["MAIS VENDIDO"],
+      "ocasioes": ["Dia dos Namorados", "Aniversários", "Declaração de amor"],
+      "cores": ["Vermelho", "Azul-noite"],
+      "imagem": "/imagens/buques/rosa-buque.png"
+    },
+    {
+      "id": "buque-primavera",
+      "nome": "Buquê Primavera",
+      "categoria": "buques",
+      "descricao": "Combinação alegre e luminosa de margaridas, gérberas vibrantes, girassol e lírio perfumado, montada com folhagens frescas para transmitir leveza e boas energias em qualquer celebração.",
+      "preco_a_partir_de": 149.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": ["MAIS VENDIDO"],
+      "ocasioes": ["Aniversários", "Agradecimentos"],
+      "cores": ["Colorido", "Amarelo", "Branco"],
+      "imagem": "/imagens/buques/primavera-buque.png"
+    },
+    {
+      "id": "buque-girassois",
+      "nome": "Buquê Girassóis",
+      "categoria": "buques",
+      "descricao": "Buquê vibrante de girassóis radiantes harmonizados com delicadas margaridas brancas e folhagens verdes, embrulhado em papel kraft rústico que realça o charme natural e acolhedor do arranjo.",
+      "preco_a_partir_de": 139.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": [],
+      "ocasioes": ["Dia dos Professores", "Aniversários", "Formaturas"],
+      "cores": ["Amarelo", "Branco"],
+      "imagem": "/imagens/buques/girassol-buque.png"
+    },
+    {
+      "id": "buque-delicado",
+      "nome": "Buquê Delicado",
+      "categoria": "buques",
+      "descricao": "Composição sofisticada e romântica que reúne peônias volumosas, hortênsia, dália e ramos aromáticos de lavanda em tons suaves, ideal para encantar em momentos especiais e inesquecíveis.",
+      "preco_a_partir_de": 229.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": ["PREMIUM"],
+      "ocasioes": ["Dia das Mães", "Casamentos", "Nascimentos"],
+      "cores": ["Rosa", "Lilás"],
+      "imagem": "/imagens/buques/delicada-buque.png"
+    },
+    {
+      "id": "buque-campestre",
+      "nome": "Buquê Campestre",
+      "categoria": "buques",
+      "descricao": "Arranjo leve com estilo de jardim colhido na hora, combinando áster, crisântemo, gerânio e lavanda perfumada em uma paleta serena de tons lilases e brancos.",
+      "preco_a_partir_de": 119.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": [],
+      "ocasioes": ["Dia dos Professores", "Agradecimentos"],
+      "cores": ["Lilás", "Roxo", "Branco"],
+      "imagem": "/imagens/buques/campestre-buque.png"
+    },
+    {
+      "id": "buque-tropical",
+      "nome": "Buquê Tropical",
+      "categoria": "buques",
+      "descricao": "Criação exótica e marcante com hibisco, orquídea, flor de lótus e gérberas em tons intensos de rosa e pink, perfeita para surpreender com personalidade e exuberância.",
+      "preco_a_partir_de": 169.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": ["NOVO"],
+      "ocasioes": ["Aniversários", "Dia da Mulher"],
+      "cores": ["Rosa", "Pink"],
+      "imagem": "/imagens/buques/tropical-buque.png"
+    },
+    {
+      "id": "buque-encanto-de-lavanda",
+      "nome": "Buquê Encanto de Lavanda",
+      "categoria": "buques",
+      "descricao": "Arranjo delicado e aromático de hastes de lavanda fresca combinadas com folhagens suaves de eucalipto e flores silvestres em tons de lilás e violeta, trazendo tranquilidade e charme campestre.",
+      "preco_a_partir_de": 149.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": [],
+      "ocasioes": ["Aniversário", "Agradecimento", "Presente Especial"],
+      "cores": ["Lilás", "Roxo"],
+      "imagem": "/imagens/buques/lavanda-buque.png"
+    },
+    {
+      "id": "buque-natalino",
+      "nome": "Buquê Natalino",
+      "categoria": "buques",
+      "descricao": "Arranjo festivo e elegante composto por rosas vermelhas, gardênias brancas perfumadas e cravos, harmonizado com folhagens verdes selecionadas para celebrar a magia do Natal.",
+      "preco_a_partir_de": 179.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": [],
+      "ocasioes": ["Natal"],
+      "cores": ["Vermelho", "Branco", "Verde"],
+      "imagem": "/imagens/buques/natal-buque.png"
+    },
+    {
+      "id": "cesta-flores-mista",
+      "nome": "Cesta de Flores Mista",
+      "categoria": "cestas-e-boxes",
+      "descricao": "Cesta artesanal generosamente preenchida com rosas, gérberas, lírios e hortênsia em um mix colorido e equilibrado, pronta para decorar ambientes e emocionar quem recebe.",
+      "preco_a_partir_de": 219.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": ["MAIS VENDIDO"],
+      "ocasioes": ["Dia das Mães", "Aniversários", "Páscoa"],
+      "cores": ["Colorido"],
+      "imagem": "/imagens/cestas/mista-cesta.png"
+    },
+    {
+      "id": "cesta-girassol",
+      "nome": "Cesta Girassol",
+      "categoria": "cestas-e-boxes",
+      "descricao": "Cesta encantadora com girassóis luminosos, margaridas delicadas e áster em contraste de amarelo, branco e roxo, trazendo calor, alegria e frescor para qualquer ocasião.",
+      "preco_a_partir_de": 199.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": [],
+      "ocasioes": ["Aniversários", "Agradecimentos"],
+      "cores": ["Amarelo", "Branco", "Roxo"],
+      "imagem": "/imagens/cestas/girassol-cesta.png"
+    },
+    {
+      "id": "cesta-carinho-de-mae",
+      "nome": "Cesta Carinho de Mãe",
+      "categoria": "cestas-e-boxes",
+      "descricao": "Arranjo exclusivo e afetuoso em cesta com peônias, azaleias, delicados galhos de flor de cerejeira e alstroemérias rosadas, pensado para homenagear com ternura e elegância.",
+      "preco_a_partir_de": 239.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": ["SAZONAL"],
+      "ocasioes": ["Dia das Mães"],
+      "cores": ["Rosa"],
+      "imagem": "/imagens/cestas/mae-cesta.png"
+    },
+    {
+      "id": "flower-box-rosas",
+      "nome": "Flower Box Rosas",
+      "categoria": "cestas-e-boxes",
+      "descricao": "Sofisticada caixa chapeleira rígida na cor azul-noite repleta de rosas vermelhas aveludadas, proporcionando uma apresentação luxuosa, moderna e pronta para exibição.",
+      "preco_a_partir_de": 249.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": ["NAMORADOS"],
+      "ocasioes": ["Dia dos Namorados"],
+      "cores": ["Vermelho", "Azul-noite"],
+      "imagem": "/imagens/cestas/rosas-box.png"
+    },
+    {
+      "id": "flower-box-colorida",
+      "nome": "Flower Box Colorida",
+      "categoria": "cestas-e-boxes",
+      "descricao": "Caixa decorativa contemporânea recheada de tulipas, gérberas e anêmonas em tons vibrantes de pink e roxo, unindo modernidade, vivacidade e charme floral.",
+      "preco_a_partir_de": 189.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": [],
+      "ocasioes": ["Dia da Mulher", "Aniversários"],
+      "cores": ["Pink", "Roxo", "Colorido"],
+      "imagem": "/imagens/cestas/colorida-box.png"
+    },
+    {
+      "id": "flower-box-mae",
+      "nome": "Flower Box Mãe",
+      "categoria": "cestas-e-boxes",
+      "descricao": "Arranjo delicado com peônias, dálias e cravos em tons de rosa acomodados em uma elegante caixa azul-névoa, combinando suavidade e acabamento impecável.",
+      "preco_a_partir_de": 219.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": ["SAZONAL"],
+      "ocasioes": ["Dia das Mães"],
+      "cores": ["Rosa", "Azul-névoa"],
+      "imagem": "/imagens/cestas/mae-box.png"
+    },
+    {
+      "id": "orquidea-no-vaso",
+      "nome": "Orquídea no Vaso",
+      "categoria": "cestas-e-boxes",
+      "descricao": "Orquídea plantada de floração duradoura acompanhada de um sofisticado cachepô azul, excelente opção de presente elegante e de longa duração para casa ou escritório.",
+      "preco_a_partir_de": 129.0,
+      "tamanhos": ["Único"],
+      "selos": ["MAIS VENDIDO"],
+      "ocasioes": ["Dia da Secretária", "Agradecimentos", "Aniversários"],
+      "cores": ["Rosa", "Azul"],
+      "imagem": "/imagens/cestas/orquidea.png"
+    },
+    {
+      "id": "vaso-de-tulipas",
+      "nome": "Vaso de Tulipas",
+      "categoria": "cestas-e-boxes",
+      "descricao": "Tulipas rosadas frescas cultivadas em vaso decorativo, trazendo delicadeza europeia, charme natural e maior durabilidade para encantar por muito mais tempo.",
+      "preco_a_partir_de": 159.0,
+      "tamanhos": ["Único"],
+      "selos": ["DURA MAIS"],
+      "ocasioes": ["Dia da Mulher", "Dia das Mães"],
+      "cores": ["Rosa"],
+      "imagem": "/imagens/cestas/tulipa.png"
+    },
+    {
+      "id": "arranjo-branco-condolencias",
+      "nome": "Arranjo Branco",
+      "categoria": "cestas-e-boxes",
+      "descricao": "Composição serena e respeitosa de lírios brancos, gardênias e crisântemos com folhagens nobres, elaborada para transmitir paz, conforto e solidariedade.",
+      "preco_a_partir_de": 259.0,
+      "tamanhos": ["P", "M", "G"],
+      "selos": [],
+      "ocasioes": ["Condolências", "Finados"],
+      "cores": ["Branco"],
+      "imagem": "/imagens/cestas/arranjo-cesta.png"
+    }
+  ],
+  "presentes_e_complementos": [
+    {
+      "id": "comp-bombons",
+      "nome": "Caixa de bombons",
+      "descricao": "Seleção gourmet de 12 bombons de chocolates finos sortidos em embalagem presenteável, ideal para adoçar e tornar o presente ainda mais especial.",
+      "preco": 49.0,
+      "imagem": "/imagens/presentes/chocolate.png"
+    },
+    {
+      "id": "comp-pelucia",
+      "nome": "Pelúcia",
+      "descricao": "Ursinho de pelúcia macio de 30 cm com acabamento antialérgico e laço delicado, uma lembrança afetuosa que eterniza o momento.",
+      "preco": 69.0,
+      "imagem": "/imagens/presentes/urso.png"
+    },
+    {
+      "id": "comp-vinho",
+      "nome": "Vinho tinto",
+      "descricao": "Garrafa de vinho tinto selecionado de 750 ml, encorpado e equilibrado, perfeito para brindar ocasiões românticas ou celebrações especiais.",
+      "preco": 89.0,
+      "imagem": "/imagens/presentes/vinho.png"
+    },
+    {
+      "id": "comp-balao",
+      "nome": "Balão metalizado",
+      "descricao": "Balão metalizado decorativo inflado com gás hélio, disponível nos formatos de coração vermelho ou estampado com a frase \"Feliz aniversário\".",
+      "preco": 29.0,
+      "imagem": "/imagens/presentes/balao.png"
+    },
+    {
+      "id": "comp-cartao",
+      "nome": "Cartão personalizado",
+      "descricao": "Cartão em papel texturizado de alta gramatura com envelope, contendo sua dedicatória escrita à mão com caligrafia cuidadosa.",
+      "preco": 9.0,
+      "imagem": "/imagens/presentes/carta.png"
+    },
+    {
+      "id": "comp-vela",
+      "nome": "Vela aromática",
+      "descricao": "Vela artesanal perfumada em recipiente de vidro reutilizável, elaborada com essências relaxantes de lavanda ou jasmim.",
+      "preco": 59.0,
+      "imagem": "/imagens/presentes/vela.png"
+    }
+  ],
+  "combos": [
+    {
+      "id": "combo-padrao",
+      "nome": "Combo Buquê + Bombons + Cartão",
+      "descricao": "Monte o presente completo escolhendo qualquer buquê do catálogo + caixa de bombons finos + cartão personalizado com dedicatória, garantindo 10% de desconto no valor total.",
+      "desconto_percentual": 10,
+      "preco_promocional": null,
+      "economia": null
+    },
+    {
+      "id": "combo-namorados",
+      "nome": "Combo Namorados",
+      "descricao": "Kit romântico completo contendo a luxuosa Flower Box Rosas na caixa azul-noite + caixa de bombons finos (12 unidades) + cartão personalizado com sua mensagem.",
+      "desconto_percentual": null,
+      "preco_promocional": 279.0,
+      "economia": 28.0
+    },
+    {
+      "id": "combo-maes",
+      "nome": "Combo Mães",
+      "descricao": "Homenagem especial reunindo a Cesta Carinho de Mãe + vela aromática relaxante (lavanda ou jasmim) + cartão personalizado escrito à mão.",
+      "desconto_percentual": null,
+      "preco_promocional": 289.0,
+      "economia": 18.0
+    }
+  ]
+}
