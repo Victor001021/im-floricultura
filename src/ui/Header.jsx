@@ -28,7 +28,7 @@ function Header() {
     <header className="header">
       <div className="logo">
         <Link to="/">
-          <img src="/Slogo2.png" alt="" />
+          <img src="/logo2.png" alt="" />
         </Link>
       </div>
       <ul className={`nav-links ${menuAberto ? "active" : ""}`}>
