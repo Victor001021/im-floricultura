@@ -1,16 +1,30 @@
-# React + Vite
+# Floricultura
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação web desenvolvida com React para uma floricultura fictícia, permitindo que clientes explorem produtos, visualizem detalhes e montem seus pedidos.
 
-Currently, two official plugins are available:
+## Demonstração
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Acessar o site] https://im-floricultura.vercel.app/
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Catálogo de flores, buquês, cestas e presentes.
+- Navegação entre categorias e páginas de produtos.
+- Visualização detalhada dos produtos.
+- Seleção de cores e tamanhos disponíveis.
+- Carrinho de compras com controle de quantidades.
+- Persistência do carrinho utilizando LocalStorage.
+- Finalização de pedidos pelo WhatsApp.
+- Layout responsivo para dispositivos móveis.
 
-## Expanding the ESLint configuration
+## Tecnologias utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- JavaScript
+- React Router
+- Context API
+- useReducer
+- CSS3
+- React Icons
+- React Hot Toast
+- Vite
