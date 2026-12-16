@@ -3,12 +3,10 @@ import useCarrinho from "../hooks/useCarrinho";
 import { abrirWhatsApp, formatCurrency } from "../utils/helpers";
 import { FaWhatsapp } from "react-icons/fa";
 import toast from "react-hot-toast";
-import { useNavigate } from "react-router";
-import { useEffect } from "react";
+import Breadcrumb from "./Breadcrumb";
 
 function CarrinhoItems() {
   const { carrinho, dispatch } = useCarrinho();
-  const navigate = useNavigate();
   const valorTotal = carrinho.reduce(
     (total, item) => total + item.preco * item.quantidade,
     0,
@@ -35,25 +33,18 @@ function CarrinhoItems() {
     });
   }
 
-  useEffect(
-    function () {
-      if (!carrinho.length) {
-        toast.error(
-          "Seu carrinho está vazio, adicione alguns itens para continuar",
-          {
-            id: "carrinho-vazio",
-          },
-        );
-        navigate("/");
-      }
-    },
-    [carrinho.length, navigate],
-  );
-
-  if (!carrinho.length) return <h2>Carrinho vazio, adicione alguns itens</h2>;
+  if (!carrinho.length)
+    return (
+      <>
+        <Breadcrumb caminhos={[{ nome: "Carrinho" }]} />
+        <h2>Carrinho vazio, adicione alguns itens</h2>;
+      </>
+    );
 
   return (
     <>
+      <Breadcrumb caminhos={[{ nome: "Carrinho" }]} />
+
       <div className="header-carrinho">
         <h2 className="titulo-carrinho">Seu carrinho</h2>
 
