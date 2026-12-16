@@ -32,7 +32,11 @@ function Items({ item, tipo }) {
       {item.selos?.map((selo) => (
         <span className="selo">{selo}</span>
       ))}
-      <img src={`${item.imagem ?? "/public/logo.jpeg"}`} alt="" />
+      <img
+        src={`${item.imagem ?? "/public/logo.jpeg"}`}
+        alt={`Imagem de ${item.nome}`}
+        loading="lazy"
+      />
       <div className="card-items">
         <h4>{item.nome}</h4>
         <span>{descricao}</span>
