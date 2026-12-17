@@ -1137,7 +1137,8 @@ footer h4,
     padding: 12px 8px;
   }
 
-  .card img {
+  .card img,
+  .imagem-wrapper {
     height: 120px;
   }
 
