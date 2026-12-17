@@ -433,7 +433,8 @@
       "nome": "Caixa de bombons",
       "descricao": "Seleção gourmet de 12 bombons de chocolates finos sortidos em embalagem presenteável, ideal para adoçar e tornar o presente ainda mais especial.",
       "preco": 49.0,
-      "imagem": "/imagens/presentes/chocolate.png"
+      "imagem": "/imagens/presentes/chocolate.png",
+      "selos": ["MAIS VENDIDO"]
     },
     {
       "id": "comp-pelucia",
