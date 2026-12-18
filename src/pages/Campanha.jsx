@@ -52,7 +52,7 @@ function Campanha() {
     });
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setProdutosFiltrados(filtrados);
-  }, [catalogo, nome]);
+  }, [nome]);
 
   return (
     <>
