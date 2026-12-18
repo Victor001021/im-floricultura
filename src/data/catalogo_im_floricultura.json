@@ -14,7 +14,15 @@
       "significado": "Amor profundo, paixão intensa, romance, admiração e devoção sincera",
       "preco": 12.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/rosa.png"
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Dia da Mulher",
+        "Dia das Mães",
+        "Natal",
+        "Aniversários",
+        "Declaração de amor"
+      ],
+      "imagem": "/imagens/flores/rosa.webp"
     },
     {
       "id": "flor-hibisco",
@@ -22,7 +30,8 @@
       "significado": "Beleza delicada, feminilidade, energia vibrante, charme tropical e virtude",
       "preco": 10.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/hibisco.png"
+      "ocasioes": ["Dia da Mulher", "Dia das Crianças", "Aniversários"],
+      "imagem": "/imagens/flores/hibisco.webp"
     },
     {
       "id": "flor-margarida",
@@ -30,7 +39,13 @@
       "significado": "Pureza, inocência, leveza, afeto verdadeiro e simplicidade alegre",
       "preco": 6.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/margarida.png"
+      "ocasioes": [
+        "Dia das Crianças",
+        "Dia da Mulher",
+        "Agradecimentos",
+        "Aniversários"
+      ],
+      "imagem": "/imagens/flores/margarida.webp"
     },
     {
       "id": "flor-cerejeira",
@@ -38,7 +53,8 @@
       "significado": "Renovação, esperança, beleza efêmera da vida e novos ciclos",
       "preco": 25.0,
       "unidade": "galho",
-      "imagem": "/imagens/flores/cerejeira.png"
+      "ocasioes": ["Dia das Mães", "Dia da Mulher", "Natal", "Aniversários"],
+      "imagem": "/imagens/flores/cerejeira.webp"
     },
     {
       "id": "flor-orquidea",
@@ -47,7 +63,15 @@
       "preco": 89.0,
       "unidade": "vaso",
       "selos": ["MAIS VENDIDO"],
-      "imagem": "/imagens/flores/orquidea.png"
+      "ocasioes": [
+        "Dia das Mães",
+        "Dia dos Pais",
+        "Dia da Mulher",
+        "Natal",
+        "Agradecimentos",
+        "Aniversários"
+      ],
+      "imagem": "/imagens/flores/orquidea.webp"
     },
     {
       "id": "flor-aster",
@@ -55,7 +79,8 @@
       "significado": "Paciência, sabedoria, delicadeza, encanto e elegância discreta",
       "preco": 7.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/aster.png"
+      "ocasioes": ["Dia dos Pais", "Dia das Mães", "Agradecimentos"],
+      "imagem": "/imagens/flores/aster.webp"
     },
     {
       "id": "flor-tulipa",
@@ -63,7 +88,13 @@
       "significado": "Declaração de amor verdadeiro, elegância, carinho e perfeição",
       "preco": 15.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/tulipa.png"
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Dia da Mulher",
+        "Dia das Mães",
+        "Declaração de amor"
+      ],
+      "imagem": "/imagens/flores/tulipa.webp"
     },
     {
       "id": "flor-girassol",
@@ -71,7 +102,14 @@
       "significado": "Alegria contagiante, lealdade, vitalidade, otimismo e energia positiva",
       "preco": 12.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/girassol.png"
+      "ocasioes": [
+        "Dia dos Pais",
+        "Dia das Crianças",
+        "Aniversários",
+        "Formaturas",
+        "Agradecimentos"
+      ],
+      "imagem": "/imagens/flores/girassol.webp"
     },
     {
       "id": "flor-lavanda",
@@ -79,7 +117,13 @@
       "significado": "Calma, serenidade, paz interior, acolhimento, equilíbrio e devoção",
       "preco": 20.0,
       "unidade": "maço",
-      "imagem": "/imagens/flores/lavanda.png"
+      "ocasioes": [
+        "Dia das Mães",
+        "Dia dos Pais",
+        "Dia da Mulher",
+        "Agradecimentos"
+      ],
+      "imagem": "/imagens/flores/lavanda.webp"
     },
     {
       "id": "flor-jasmim",
@@ -87,7 +131,8 @@
       "significado": "Amabilidade, doçura, simpatia, pureza e encanto envolvente",
       "preco": 9.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/jasmim.png"
+      "ocasioes": ["Dia da Mulher", "Dia das Mães", "Agradecimentos"],
+      "imagem": "/imagens/flores/jasmim.webp"
     },
     {
       "id": "flor-lirio",
@@ -96,7 +141,8 @@
       "preco": 18.0,
       "unidade": "haste",
       "selos": ["MAIS VENDIDO"],
-      "imagem": "/imagens/flores/lirio.png"
+      "ocasioes": ["Dia das Mães", "Natal", "Dia da Mulher", "Condolências"],
+      "imagem": "/imagens/flores/lirio.webp"
     },
     {
       "id": "flor-cravo",
@@ -104,7 +150,8 @@
       "significado": "Admiração, respeito profundo, gratidão, distinção e amor fiel",
       "preco": 7.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/cravo.png"
+      "ocasioes": ["Dia dos Pais", "Dia das Mães", "Natal", "Agradecimentos"],
+      "imagem": "/imagens/flores/cravo.webp"
     },
     {
       "id": "flor-hortensia",
@@ -112,7 +159,8 @@
       "significado": "Gratidão sincera, abundância, compreensão, harmonia e emoções genuínas",
       "preco": 22.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/hortensia.png"
+      "ocasioes": ["Dia das Mães", "Dia dos Pais", "Natal", "Agradecimentos"],
+      "imagem": "/imagens/flores/hortensia.webp"
     },
     {
       "id": "flor-peonia",
@@ -121,7 +169,13 @@
       "preco": 28.0,
       "selos": ["MAIS VENDIDO"],
       "unidade": "haste",
-      "imagem": "/imagens/flores/peonia.png"
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Dia das Mães",
+        "Dia da Mulher",
+        "Casamentos"
+      ],
+      "imagem": "/imagens/flores/peonia.webp"
     },
     {
       "id": "flor-iris",
@@ -129,7 +183,8 @@
       "significado": "Esperança, fé, sabedoria, coragem e boas notícias",
       "preco": 12.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/iris.png"
+      "ocasioes": ["Dia dos Pais", "Natal", "Formaturas"],
+      "imagem": "/imagens/flores/iris.webp"
     },
     {
       "id": "flor-gardenia",
@@ -137,7 +192,13 @@
       "significado": "Carinho puro, sinceridade, gentileza, doçura e amor secreto",
       "preco": 15.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/gardenia.png"
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Dia da Mulher",
+        "Natal",
+        "Declaração de amor"
+      ],
+      "imagem": "/imagens/flores/gardenia.webp"
     },
     {
       "id": "flor-lotus",
@@ -145,7 +206,8 @@
       "significado": "Renascimento, superação, pureza espiritual, serenidade e iluminação",
       "preco": 30.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/lotus.png"
+      "ocasioes": ["Dia da Mulher", "Natal", "Agradecimentos"],
+      "imagem": "/imagens/flores/lotus.webp"
     },
     {
       "id": "flor-dalia",
@@ -153,7 +215,8 @@
       "significado": "Elegância, dignidade, compromisso duradouro, força interior e criatividade",
       "preco": 14.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/dalia.png"
+      "ocasioes": ["Dia das Mães", "Dia dos Namorados", "Dia da Mulher"],
+      "imagem": "/imagens/flores/dalia.webp"
     },
     {
       "id": "flor-crisantemo",
@@ -162,7 +225,8 @@
       "preco": 8.0,
       "unidade": "haste",
       "selos": ["PREMIUM"],
-      "imagem": "/imagens/flores/crisantemo.png"
+      "ocasioes": ["Dia dos Pais", "Natal", "Finados", "Condolências"],
+      "imagem": "/imagens/flores/crisantemo.webp"
     },
     {
       "id": "flor-narciso",
@@ -170,7 +234,8 @@
       "significado": "Recomeço, renovação, vitalidade, esperança e novos horizontes",
       "preco": 10.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/narciso.png"
+      "ocasioes": ["Natal", "Dia das Crianças", "Aniversários"],
+      "imagem": "/imagens/flores/narciso.webp"
     },
     {
       "id": "flor-azaleia",
@@ -178,7 +243,8 @@
       "significado": "Delicadeza, feminilidade, ternura, cuidado e perseverança",
       "preco": 45.0,
       "unidade": "vaso",
-      "imagem": "/imagens/flores/azaleia.png"
+      "ocasioes": ["Dia das Mães", "Dia da Mulher", "Natal"],
+      "imagem": "/imagens/flores/azaleia.webp"
     },
     {
       "id": "flor-geranio",
@@ -186,7 +252,8 @@
       "significado": "Amizade verdadeira, alegria acolhedora, conforto e boas energias para o lar",
       "preco": 25.0,
       "unidade": "vaso",
-      "imagem": "/imagens/flores/geranio.png"
+      "ocasioes": ["Dia das Mães", "Dia dos Pais", "Natal", "Agradecimentos"],
+      "imagem": "/imagens/flores/geranio.webp"
     },
     {
       "id": "flor-gerbera",
@@ -194,7 +261,13 @@
       "significado": "Alegria pura, entusiasmo, leveza, energia vibrante e celebração da vida",
       "preco": 8.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/gerbera.png"
+      "ocasioes": [
+        "Dia das Crianças",
+        "Dia da Mulher",
+        "Aniversários",
+        "Agradecimentos"
+      ],
+      "imagem": "/imagens/flores/gerbera.webp"
     },
     {
       "id": "flor-anemona",
@@ -202,7 +275,8 @@
       "significado": "Expectativa apaixonada, sinceridade, proteção e sensibilidade",
       "preco": 16.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/anemona.png"
+      "ocasioes": ["Dia dos Namorados", "Dia da Mulher", "Declaração de amor"],
+      "imagem": "/imagens/flores/anemona.webp"
     },
     {
       "id": "flor-alstroemeria",
@@ -210,7 +284,14 @@
       "significado": "Amizade duradoura, cumplicidade, devoção, apoio mútuo e prosperidade",
       "preco": 7.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/alstroemeria.png"
+      "ocasioes": [
+        "Dia das Mães",
+        "Dia dos Pais",
+        "Dia das Crianças",
+        "Agradecimentos",
+        "Aniversários"
+      ],
+      "imagem": "/imagens/flores/alstroemeria.webp"
     },
     {
       "id": "flor-papoula",
@@ -218,7 +299,8 @@
       "significado": "Lembrança afetuosa, imaginação, paz, consolo e beleza marcante",
       "preco": 14.0,
       "unidade": "haste",
-      "imagem": "/imagens/flores/papoula.png"
+      "ocasioes": ["Dia das Crianças", "Dia dos Namorados", "Aniversários"],
+      "imagem": "/imagens/flores/papoula.webp"
     }
   ],
   "produtos": [
@@ -230,9 +312,16 @@
       "preco_a_partir_de": 189.0,
       "tamanhos": ["P", "M", "G"],
       "selos": ["MAIS VENDIDO"],
-      "ocasioes": ["Dia dos Namorados", "Aniversários", "Declaração de amor"],
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Dia da Mulher",
+        "Dia das Mães",
+        "Natal",
+        "Aniversários",
+        "Declaração de amor"
+      ],
       "cores": ["Vermelho", "Azul-noite"],
-      "imagem": "/imagens/buques/rosa-buque.png"
+      "imagem": "/imagens/buques/rosa-buque.webp"
     },
     {
       "id": "buque-primavera",
@@ -242,9 +331,14 @@
       "preco_a_partir_de": 149.0,
       "tamanhos": ["P", "M", "G"],
       "selos": ["MAIS VENDIDO"],
-      "ocasioes": ["Aniversários", "Agradecimentos"],
+      "ocasioes": [
+        "Dia das Crianças",
+        "Dia da Mulher",
+        "Aniversários",
+        "Agradecimentos"
+      ],
       "cores": ["Colorido", "Amarelo", "Branco"],
-      "imagem": "/imagens/buques/primavera-buque.png"
+      "imagem": "/imagens/buques/primavera-buque.webp"
     },
     {
       "id": "buque-girassois",
@@ -254,9 +348,15 @@
       "preco_a_partir_de": 139.0,
       "tamanhos": ["P", "M", "G"],
       "selos": [],
-      "ocasioes": ["Dia dos Professores", "Aniversários", "Formaturas"],
+      "ocasioes": [
+        "Dia dos Pais",
+        "Dia das Crianças",
+        "Dia dos Professores",
+        "Aniversários",
+        "Formaturas"
+      ],
       "cores": ["Amarelo", "Branco"],
-      "imagem": "/imagens/buques/girassol-buque.png"
+      "imagem": "/imagens/buques/girassol-buque.webp"
     },
     {
       "id": "buque-delicado",
@@ -266,9 +366,15 @@
       "preco_a_partir_de": 229.0,
       "tamanhos": ["P", "M", "G"],
       "selos": ["PREMIUM"],
-      "ocasioes": ["Dia das Mães", "Casamentos", "Nascimentos"],
+      "ocasioes": [
+        "Dia das Mães",
+        "Dia da Mulher",
+        "Dia dos Namorados",
+        "Casamentos",
+        "Nascimentos"
+      ],
       "cores": ["Rosa", "Lilás"],
-      "imagem": "/imagens/buques/delicada-buque.png"
+      "imagem": "/imagens/buques/delicada-buque.webp"
     },
     {
       "id": "buque-campestre",
@@ -278,9 +384,14 @@
       "preco_a_partir_de": 119.0,
       "tamanhos": ["P", "M", "G"],
       "selos": [],
-      "ocasioes": ["Dia dos Professores", "Agradecimentos"],
+      "ocasioes": [
+        "Dia dos Pais",
+        "Dia das Mães",
+        "Dia dos Professores",
+        "Agradecimentos"
+      ],
       "cores": ["Lilás", "Roxo", "Branco"],
-      "imagem": "/imagens/buques/campestre-buque.png"
+      "imagem": "/imagens/buques/campestre-buque.webp"
     },
     {
       "id": "buque-tropical",
@@ -290,9 +401,9 @@
       "preco_a_partir_de": 169.0,
       "tamanhos": ["P", "M", "G"],
       "selos": ["NOVO"],
-      "ocasioes": ["Aniversários", "Dia da Mulher"],
+      "ocasioes": ["Dia da Mulher", "Dia das Crianças", "Aniversários"],
       "cores": ["Rosa", "Pink"],
-      "imagem": "/imagens/buques/tropical-buque.png"
+      "imagem": "/imagens/buques/tropical-buque.webp"
     },
     {
       "id": "buque-encanto-de-lavanda",
@@ -302,9 +413,15 @@
       "preco_a_partir_de": 149.0,
       "tamanhos": ["P", "M", "G"],
       "selos": [],
-      "ocasioes": ["Aniversário", "Agradecimento", "Presente Especial"],
+      "ocasioes": [
+        "Dia das Mães",
+        "Dia dos Pais",
+        "Dia da Mulher",
+        "Aniversários",
+        "Agradecimentos"
+      ],
       "cores": ["Lilás", "Roxo"],
-      "imagem": "/imagens/buques/lavanda-buque.png"
+      "imagem": "/imagens/buques/lavanda-buque.webp"
     },
     {
       "id": "buque-natalino",
@@ -316,7 +433,7 @@
       "selos": [],
       "ocasioes": ["Natal"],
       "cores": ["Vermelho", "Branco", "Verde"],
-      "imagem": "/imagens/buques/natal-buque.png"
+      "imagem": "/imagens/buques/natal-buque.webp"
     },
     {
       "id": "cesta-flores-mista",
@@ -326,9 +443,16 @@
       "preco_a_partir_de": 219.0,
       "tamanhos": ["P", "M", "G"],
       "selos": ["MAIS VENDIDO"],
-      "ocasioes": ["Dia das Mães", "Aniversários", "Páscoa"],
+      "ocasioes": [
+        "Dia das Mães",
+        "Dia da Mulher",
+        "Dia das Crianças",
+        "Natal",
+        "Aniversários",
+        "Páscoa"
+      ],
       "cores": ["Colorido"],
-      "imagem": "/imagens/cestas/mista-cesta.png"
+      "imagem": "/imagens/cestas/mista-cesta.webp"
     },
     {
       "id": "cesta-girassol",
@@ -338,9 +462,14 @@
       "preco_a_partir_de": 199.0,
       "tamanhos": ["P", "M", "G"],
       "selos": [],
-      "ocasioes": ["Aniversários", "Agradecimentos"],
+      "ocasioes": [
+        "Dia dos Pais",
+        "Dia das Crianças",
+        "Aniversários",
+        "Agradecimentos"
+      ],
       "cores": ["Amarelo", "Branco", "Roxo"],
-      "imagem": "/imagens/cestas/girassol-cesta.png"
+      "imagem": "/imagens/cestas/girassol-cesta.webp"
     },
     {
       "id": "cesta-carinho-de-mae",
@@ -350,9 +479,9 @@
       "preco_a_partir_de": 239.0,
       "tamanhos": ["P", "M", "G"],
       "selos": ["SAZONAL"],
-      "ocasioes": ["Dia das Mães"],
+      "ocasioes": ["Dia das Mães", "Dia da Mulher"],
       "cores": ["Rosa"],
-      "imagem": "/imagens/cestas/mae-cesta.png"
+      "imagem": "/imagens/cestas/mae-cesta.webp"
     },
     {
       "id": "flower-box-rosas",
@@ -362,9 +491,14 @@
       "preco_a_partir_de": 249.0,
       "tamanhos": ["P", "M", "G"],
       "selos": ["NAMORADOS"],
-      "ocasioes": ["Dia dos Namorados"],
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Dia da Mulher",
+        "Natal",
+        "Declaração de amor"
+      ],
       "cores": ["Vermelho", "Azul-noite"],
-      "imagem": "/imagens/cestas/rosas-box.png"
+      "imagem": "/imagens/cestas/rosas-box.webp"
     },
     {
       "id": "flower-box-colorida",
@@ -374,9 +508,14 @@
       "preco_a_partir_de": 189.0,
       "tamanhos": ["P", "M", "G"],
       "selos": [],
-      "ocasioes": ["Dia da Mulher", "Aniversários"],
+      "ocasioes": [
+        "Dia da Mulher",
+        "Dia das Crianças",
+        "Dia dos Namorados",
+        "Aniversários"
+      ],
       "cores": ["Pink", "Roxo", "Colorido"],
-      "imagem": "/imagens/cestas/colorida-box.png"
+      "imagem": "/imagens/cestas/colorida-box.webp"
     },
     {
       "id": "flower-box-mae",
@@ -386,9 +525,9 @@
       "preco_a_partir_de": 219.0,
       "tamanhos": ["P", "M", "G"],
       "selos": ["SAZONAL"],
-      "ocasioes": ["Dia das Mães"],
+      "ocasioes": ["Dia das Mães", "Dia da Mulher"],
       "cores": ["Rosa", "Azul-névoa"],
-      "imagem": "/imagens/cestas/mae-box.png"
+      "imagem": "/imagens/cestas/mae-box.webp"
     },
     {
       "id": "orquidea-no-vaso",
@@ -398,9 +537,17 @@
       "preco_a_partir_de": 129.0,
       "tamanhos": ["Único"],
       "selos": ["MAIS VENDIDO"],
-      "ocasioes": ["Dia da Secretária", "Agradecimentos", "Aniversários"],
+      "ocasioes": [
+        "Dia dos Pais",
+        "Dia das Mães",
+        "Dia da Mulher",
+        "Natal",
+        "Dia da Secretária",
+        "Agradecimentos",
+        "Aniversários"
+      ],
       "cores": ["Rosa", "Azul"],
-      "imagem": "/imagens/cestas/orquidea.png"
+      "imagem": "/imagens/cestas/orquidea.webp"
     },
     {
       "id": "vaso-de-tulipas",
@@ -410,9 +557,14 @@
       "preco_a_partir_de": 159.0,
       "tamanhos": ["Único"],
       "selos": ["DURA MAIS"],
-      "ocasioes": ["Dia da Mulher", "Dia das Mães"],
+      "ocasioes": [
+        "Dia da Mulher",
+        "Dia das Mães",
+        "Dia dos Namorados",
+        "Natal"
+      ],
       "cores": ["Rosa"],
-      "imagem": "/imagens/cestas/tulipa.png"
+      "imagem": "/imagens/cestas/tulipa.webp"
     },
     {
       "id": "arranjo-branco-condolencias",
@@ -422,9 +574,9 @@
       "preco_a_partir_de": 259.0,
       "tamanhos": ["P", "M", "G"],
       "selos": [],
-      "ocasioes": ["Condolências", "Finados"],
+      "ocasioes": ["Condolências", "Finados", "Natal"],
       "cores": ["Branco"],
-      "imagem": "/imagens/cestas/arranjo-cesta.png"
+      "imagem": "/imagens/cestas/arranjo-cesta.webp"
     }
   ],
   "presentes_e_complementos": [
@@ -433,7 +585,16 @@
       "nome": "Caixa de bombons",
       "descricao": "Seleção gourmet de 12 bombons de chocolates finos sortidos em embalagem presenteável, ideal para adoçar e tornar o presente ainda mais especial.",
       "preco": 49.0,
-      "imagem": "/imagens/presentes/chocolate.png",
+      "ocasioes": [
+        "Dia dos Namorados",
+        "Dia das Mães",
+        "Dia dos Pais",
+        "Dia das Crianças",
+        "Dia da Mulher",
+        "Natal",
+        "Aniversários"
+      ],
+      "imagem": "/imagens/presentes/chocolate.webp",
       "selos": ["MAIS VENDIDO"]
     },
     {
@@ -441,35 +602,66 @@
       "nome": "Pelúcia",
       "descricao": "Ursinho de pelúcia macio de 30 cm com acabamento antialérgico e laço delicado, uma lembrança afetuosa que eterniza o momento.",
       "preco": 69.0,
-      "imagem": "/imagens/presentes/urso.png"
+      "ocasioes": [
+        "Dia das Crianças",
+        "Dia dos Namorados",
+        "Natal",
+        "Aniversários"
+      ],
+      "imagem": "/imagens/presentes/urso.webp"
     },
     {
       "id": "comp-vinho",
       "nome": "Vinho tinto",
       "descricao": "Garrafa de vinho tinto selecionado de 750 ml, encorpado e equilibrado, perfeito para brindar ocasiões românticas ou celebrações especiais.",
       "preco": 89.0,
-      "imagem": "/imagens/presentes/vinho.png"
+      "ocasioes": [
+        "Dia dos Pais",
+        "Dia dos Namorados",
+        "Natal",
+        "Dia da Mulher",
+        "Aniversários"
+      ],
+      "imagem": "/imagens/presentes/vinho.webp"
     },
     {
       "id": "comp-balao",
       "nome": "Balão metalizado",
       "descricao": "Balão metalizado decorativo inflado com gás hélio, disponível nos formatos de coração vermelho ou estampado com a frase \"Feliz aniversário\".",
       "preco": 29.0,
-      "imagem": "/imagens/presentes/balao.png"
+      "ocasioes": ["Dia das Crianças", "Dia dos Namorados", "Aniversários"],
+      "imagem": "/imagens/presentes/balao.webp"
     },
     {
       "id": "comp-cartao",
       "nome": "Cartão personalizado",
       "descricao": "Cartão em papel texturizado de alta gramatura com envelope, contendo sua dedicatória escrita à mão com caligrafia cuidadosa.",
       "preco": 9.0,
-      "imagem": "/imagens/presentes/carta.png"
+      "ocasioes": [
+        "Natal",
+        "Dia da Mulher",
+        "Dia das Mães",
+        "Dia dos Namorados",
+        "Dia dos Pais",
+        "Dia das Crianças",
+        "Aniversários",
+        "Agradecimentos"
+      ],
+      "imagem": "/imagens/presentes/carta.webp"
     },
     {
       "id": "comp-vela",
       "nome": "Vela aromática",
       "descricao": "Vela artesanal perfumada em recipiente de vidro reutilizável, elaborada com essências relaxantes de lavanda ou jasmim.",
       "preco": 59.0,
-      "imagem": "/imagens/presentes/vela.png"
+      "ocasioes": [
+        "Dia das Mães",
+        "Dia da Mulher",
+        "Dia dos Pais",
+        "Natal",
+        "Agradecimentos"
+      ],
+      "imagem": "/imagens/presentes/vela.webp"
     }
   ],
   "combos": [
@@ -479,7 +671,16 @@
       "descricao": "Monte o presente completo escolhendo qualquer buquê do catálogo + caixa de bombons finos + cartão personalizado com dedicatória, garantindo 10% de desconto no valor total.",
       "desconto_percentual": 10,
       "preco_promocional": null,
-      "economia": null
+      "economia": null,
+      "ocasioes": [
+        "Natal",
+        "Dia da Mulher",
+        "Dia das Mães",
+        "Dia dos Namorados",
+        "Dia dos Pais",
+        "Dia das Crianças",
+        "Aniversários"
+      ]
     },
     {
       "id": "combo-namorados",
@@ -487,7 +688,8 @@
       "descricao": "Kit romântico completo contendo a luxuosa Flower Box Rosas na caixa azul-noite + caixa de bombons finos (12 unidades) + cartão personalizado com sua mensagem.",
       "desconto_percentual": null,
       "preco_promocional": 279.0,
-      "economia": 28.0
+      "economia": 28.0,
+      "ocasioes": ["Dia dos Namorados", "Declaração de amor"]
     },
     {
       "id": "combo-maes",
@@ -495,7 +697,8 @@
       "descricao": "Homenagem especial reunindo a Cesta Carinho de Mãe + vela aromática relaxante (lavanda ou jasmim) + cartão personalizado escrito à mão.",
       "desconto_percentual": null,
       "preco_promocional": 289.0,
-      "economia": 18.0
+      "economia": 18.0,
+      "ocasioes": ["Dia das Mães", "Dia da Mulher"]
     }
   ]
 }

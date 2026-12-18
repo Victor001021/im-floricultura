@@ -1,0 +1,120 @@
+{
+  "configuracao": {
+    "fuso_horario": "America/Sao_Paulo",
+    "campanha_padrao": "institucional"
+  },
+  "campanhas": [
+    {
+      "id": "natal-2026",
+      "nome": "Natal",
+      "data_inicio": "2026-12-01",
+      "data_fim": "2026-12-25",
+      "titulo": "Espalhe amor e encanto neste Natal",
+      "descricao": "Presentes e arranjos especiais para celebrar momentos únicos.",
+      "imagem_desktop": "/public/imagens/campanhas/natal-desktop.webp",
+      "imagem_mobile": "/public/imagens/campanhas/natal-mobile.webp",
+      "texto_botao": "Ver coleção de Natal",
+      "link_botao": "/campanha/natal",
+      "prioridade": 1,
+      "ativa": true
+    },
+    {
+      "id": "dia-da-mulher-2027",
+      "nome": "Dia da Mulher",
+      "data_inicio": "2027-03-01",
+      "data_fim": "2027-03-08",
+      "titulo": "Celebre a força e a beleza de ser mulher",
+      "descricao": "Surpreenda mulheres especiais com flores e carinho.",
+      "imagem_desktop": "/public/imagens/campanhas/mulher-desktop.webp",
+      "imagem_mobile": "/public/imagens/campanhas/mulher-mobile.webp",
+      "texto_botao": "Ver presentes",
+      "link_botao": "/campanha/dia-da-mulher",
+      "prioridade": 1,
+      "ativa": true
+    },
+    {
+      "id": "dia-das-maes-2027",
+      "nome": "Dia das Mães",
+      "data_inicio": "2027-05-01",
+      "data_fim": "2027-05-09",
+      "titulo": "Um carinho que floresce em cada abraço",
+      "descricao": "Demonstre todo o seu amor com um buquê especial.",
+      "imagem_desktop": "/public/imagens/campanhas/maes-desktop.webp",
+      "imagem_mobile": "/public/imagens/campanhas/maes-mobile.webp",
+      "texto_botao": "Presentear minha mãe",
+      "link_botao": "/campanha/dia-das-maes",
+      "prioridade": 1,
+      "ativa": true
+    },
+    {
+      "id": "dia-dos-namorados-2027",
+      "nome": "Dia dos Namorados",
+      "data_inicio": "2027-06-01",
+      "data_fim": "2027-06-12",
+      "titulo": "Declare seu amor em forma de flores",
+      "descricao": "Encontre o presente perfeito para surpreender quem você ama.",
+      "imagem_desktop": "/public/imagens/campanhas/namorados-desktop.webp",
+      "imagem_mobile": "/public/imagens/campanhas/namorados-mobile.webp",
+      "texto_botao": "Encontrar meu presente",
+      "link_botao": "/campanha/dia-dos-namorados",
+      "prioridade": 1,
+      "ativa": true
+    },
+    {
+      "id": "dia-dos-pais-2027",
+      "nome": "Dia dos Pais",
+      "data_inicio": "2027-08-01",
+      "data_fim": "2027-08-08",
+      "titulo": "Um presente para quem sempre esteve ao seu lado",
+      "descricao": "Surpreenda com um presente cheio de significado.",
+      "imagem_desktop": "/public/imagens/campanhas/pais-desktop.webp",
+      "imagem_mobile": "/public/imagens/campanhas/pais-mobile.webp",
+      "texto_botao": "Ver presentes",
+      "link_botao": "/campanha/dia-dos-pais",
+      "prioridade": 1,
+      "ativa": true
+    },
+    {
+      "id": "dia-das-criancas-2027",
+      "nome": "Dia das Crianças",
+      "data_inicio": "2027-10-01",
+      "data_fim": "2027-10-12",
+      "titulo": "Pequenos gestos, grandes sorrisos",
+      "descricao": "Cores e flores para tornar o dia ainda mais especial.",
+      "imagem_desktop": "/public/imagens/campanhas/criancas-desktop.webp",
+      "imagem_mobile": "/public/imagens/campanhas/criancas-mobile.webp",
+      "texto_botao": "Explorar presentes",
+      "link_botao": "/campanha/dia-das-criancas",
+      "prioridade": 1,
+      "ativa": true
+    },
+    {
+      "id": "natal-2027",
+      "nome": "Natal",
+      "data_inicio": "2027-12-01",
+      "data_fim": "2027-12-25",
+      "titulo": "Espalhe amor e encanto neste Natal",
+      "descricao": "Presentes e arranjos especiais para celebrar momentos únicos.",
+      "imagem_desktop": "/public/imagens/campanhas/natal-desktop.webp",
+      "imagem_mobile": "/public/imagens/campanhas/natal-mobile.webp",
+      "texto_botao": "Ver coleção de Natal",
+      "link_botao": "/campanha/natal",
+      "prioridade": 1,
+      "ativa": true
+    },
+    {
+      "id": "institucional",
+      "nome": "Institucional",
+      "data_inicio": null,
+      "data_fim": null,
+      "titulo": "Flores que transformam momentos em memórias",
+      "descricao": "Encontre flores e presentes para demonstrar o que palavras não conseguem dizer.",
+      "imagem_desktop": "/public/imagens/campanhas/institucional-desktop.webp",
+      "imagem_mobile": "/public/imagens/campanhas/institucional-mobile.webp",
+      "texto_botao": "Explorar produtos",
+      "link_botao": "/#produtos",
+      "prioridade": 0,
+      "ativa": true
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import { Link } from "react-router";
 import catalogo from "../data/catalogo_im_floricultura.json";
 import Items from "../ui/Items";
+import BannerCampanha from "../ui/BannerCampanha";
 
 const LIMITE_POR_CATEGORIA = 4;
 
@@ -42,20 +43,7 @@ function Home() {
 
   return (
     <div className="home">
-      <div className="banner">
-        <div className="banner-conteudo">
-          <h1>
-            Flores que
-            <span>transformam momentos</span>
-            <span>em memórias.</span>
-          </h1>
-
-          <a href="#produtos" className="btn-explorar">
-            Explore nossos produtos &rarr;
-          </a>
-        </div>
-      </div>
-
+      <BannerCampanha />
       <div id="produtos">
         <SecaoVitrine
           titulo="Flores avulsas"

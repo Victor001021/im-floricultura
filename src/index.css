@@ -240,9 +240,11 @@ a.active {
 
 /* Home */
 .banner {
+  --banner-desktop: url("/public/imagens/campanhas/institucional-desktop.webp");
+  --banner-mobile: url("/public/imagens/campanhas/institucional-mobile.webp");
   width: 100vw;
   margin-left: calc(50% - 50vw);
-  background: url("/banner.jpeg") center / cover no-repeat;
+  background: var(--banner-desktop) center / cover no-repeat;
   height: calc(100vh - 78.8px);
   margin-top: -10px;
 
@@ -1080,13 +1082,15 @@ footer h4,
     height: auto;
     min-height: 440px;
     background:
-      linear-gradient(
+      /* linear-gradient(
         to bottom,
         rgba(248, 246, 241, 0.92) 0%,
         rgba(248, 246, 241, 0.78) 55%,
         rgba(248, 246, 241, 0.25) 100%
-      ),
-      url("/banner.jpeg") 80% center / cover no-repeat;
+      ), */ var(
+        --banner-mobile
+      )
+      80% center / cover no-repeat;
     justify-content: flex-start;
   }
 
@@ -1096,7 +1100,7 @@ footer h4,
   }
 
   .banner-conteudo h1 {
-    font-size: clamp(1.75rem, 7.5vw, 2.4rem);
+    font-size: clamp(1.85rem, 7.5vw, 2.4rem);
     line-height: 1.2;
     margin: 0 0 16px;
   }

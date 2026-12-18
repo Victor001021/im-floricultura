@@ -2,7 +2,6 @@ import { createBrowserRouter, RouterProvider } from "react-router";
 import AppLayout from "./ui/AppLayout";
 import Home from "./pages/Home";
 import Catalogo from "./pages/Catalogo";
-import DetalheProduto from "./pages/DetalheProduto";
 import Flores from "./pages/Flores";
 import Buques from "./pages/Buques";
 import Cestas from "./pages/Cestas";
@@ -11,6 +10,7 @@ import Datas from "./pages/Datas";
 import Contato from "./pages/Contato";
 import Carrinho from "./pages/Carrinho";
 import Detalhes from "./pages/Detalhes";
+import Campanha from "./pages/Campanha";
 
 const router = createBrowserRouter([
   {
@@ -27,7 +27,7 @@ const router = createBrowserRouter([
       { path: "/contato", element: <Contato /> },
       { path: "/carrinho", element: <Carrinho /> },
       { path: "/detalhes/:tipo/:itemId", element: <Detalhes /> },
-      { path: "/detalhe-produto", element: <DetalheProduto /> },
+      { path: "/campanha/:nome", element: <Campanha /> },
     ],
   },
 ]);
